@@ -1,0 +1,24 @@
+/* Homepage only: one identity and a work-first layout. */
+body.home .home-name {margin:0;line-height:1;}
+body.home .home-identity {gap:5px;}
+body.home .home-logo {font-size:clamp(16px,3.3vw,21px) !important;letter-spacing:.035em !important;line-height:1.15;}
+body.home .home-role {font-size:11px;line-height:1.3;letter-spacing:.11em;text-transform:uppercase;color:#676767;}
+body.home #works .section-rule {display:none;}
+body.home #works .section-head {padding-block:18px 16px;}
+
+@media (min-width:901px) {
+  body.home .home-header {min-height:96px;}
+  body.home .home-identity {gap:6px;}
+  body.home .home-logo {font-size:clamp(20px,2.1vw,31px) !important;letter-spacing:.025em !important;line-height:1.1;}
+  body.home .home-role {font-size:12px;}
+  body.home #works {padding-bottom:26px;}
+  body.home #works .works-grid, body.home #works .section-head {width:min(100%,clamp(760px,calc(177.8vh - 385px),1280px));max-width:none;margin-inline:auto;}
+  body.home #works .works-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;}
+  body.home #works .works-grid .work-frame {max-height:none !important;aspect-ratio:16/9;}
+  body.home #works .works-grid .work-frame img {height:100%;width:100%;object-fit:cover;}
+  body.home #works .works-grid .work-meta {padding-top:9px;min-height:44px;row-gap:3px;line-height:1.25;}
+}
+@media (max-width:600px) {
+  body.home .home-header {min-height:76px;}
+  body.home #works .works-grid {grid-template-columns:1fr;}
+}
