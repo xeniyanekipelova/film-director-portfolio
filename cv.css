@@ -22,3 +22,7 @@
   .cv-page .cv-section:first-of-type .cv-entry p {display: inline; margin: 0;}
   .cv-page .cv-section:first-of-type .cv-entry p + p::before {content: ' · ';}
 }
+
+/* Portrait: preserve the full width and crop the lower edge only. */
+.cv-page .cv-portrait {aspect-ratio: 4 / 5; overflow: hidden;}
+.cv-page .cv-portrait img {display: block; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: center top;}
