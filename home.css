@@ -1,19 +1,6 @@
-/* Homepage identity and compact commercial brand grid. */
-body.home .home-name {margin:0;line-height:1;}
-body.home .home-identity {gap:5px;}
-body.home .home-logo {font-size:clamp(16px,3.3vw,21px) !important;letter-spacing:.035em !important;line-height:1.15;}
-body.home .home-role {font-size:11px;line-height:1.3;letter-spacing:.11em;text-transform:uppercase;color:#676767;}
+/* Homepage and compact commercial brand grid. */
+body.home .home-name {margin:0;font-size:inherit;line-height:inherit;}
 body.home #works .section-rule {display:none;}
-
-@media (min-width:901px) {
-  body.home .home-header {min-height:96px;}
-  body.home .home-identity {gap:6px;}
-  body.home .home-logo {font-size:clamp(20px,2.1vw,31px) !important;letter-spacing:.025em !important;line-height:1.1;}
-  body.home .home-role {font-size:12px;}
-}
-@media (max-width:600px) {
-  body.home .home-header {min-height:76px;}
-}
 
 body.home .commercial.tenders .brand-grid {width:100%;max-width:40rem;gap:0 18px;}
 body.home .commercial.tenders .brand-name {min-height:58px;font-size:clamp(14px,1.15vw,17px);line-height:1.35;}
