@@ -9,5 +9,6 @@ body.home .commercial.tenders .brand-name {min-height:58px;font-size:clamp(14px,
   body.home .commercial.tenders .brand-name {min-height:52px;}
 }
 @media (min-width:901px) {
-  body.home .commercial.tenders .brand-grid {justify-self:end;}
+  body.home .commercial.tenders .brand-grid {justify-self:end;align-self:stretch;align-content:stretch;grid-auto-rows:minmax(58px,1fr);}
+  body.home .commercial.tenders .tenders-copy {display:flex;flex-direction:column;justify-content:space-between;}
 }
